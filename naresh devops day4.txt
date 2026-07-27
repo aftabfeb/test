@@ -1,0 +1,100 @@
+server: servs to clients
+why to use servers?
+to host the application.
+application: multiple of services
+
+TYPE OF SERVES:
+1. PRESENTATION LAYER
+2. APPLICATION LAYER
+3. DB LAYER
+
+PRESENTATION/WEB SERVER: To see the application
+top layer 
+its also called as client layer
+who: UI dev
+what: front end code(html, css, js)
+
+SERVER: 
+IN AWS OUR SERVERS ARE CALLED AS EC2 INSTANCES.
+EC2= ELASTIC COMPUTE CLOUD 
+
+IT WILL HAVE 7 STEPS.
+
+1. Tags = NAME
+2. AMI= OS, SOFTWARE (AMI=AMAZON MACHINE IMAGE)
+OS = ITS AN MEDIUM BLW USER AND COMPUTER FOR COMMUNICATION.
+3. INSTANCE TYPE= RAM AND CPU (T2.MICRO= 1CPU, 1RAM)
+4. KEYPAIR= TO LOGIN (2 keys: 1 public 2 private)
+5. NETWORK= SECURITY GROUP IS USED TO DEFINE THE PORTS 
+SSH - 22 = SECURE SHELL (TO CONNECT TO SERVER)
+ALL TRAFFIC = 0 - 65535
+6. EBS VOLUME= TO STORE THE DATA (DEFAULT=8)
+7. SUMMARY 
+
+========================================================
+AWS ACCOUNT CREATION.
+
+Credit/Debit: Master card/Visa -- > international transaction enabled
+5 steps:
+
+1. username, email and password
+2. Contact Information 
+3. Billing Information (card details)
+4. Confirm your identity 
+
+==================================================================
+LINUX:
+OS - Is to communicate with the system.
+
+TYPES OF OS:
+1. WINDOWS
+2. LINUX
+3. MAC-OS
+
+INTRO:
+Its a free and open-source os.
+android = Linux (86%)
+supercomputers = 500/500
+servers = 96%
+
+WHY LINUX?
+no cost
+high security 
+high performance
+supports all programming languages
+linux is created by using the c programming.
+
+COMPONENTS:
+1. KERNEL: to deal with hardware
+2. Daemon: to deal with a background process
+3. SHELL: to deal with user inputs (command, script, program)
+
+MODES:
+1. GUI: GRAPHICAL USER INTERFACE
+2. CLI: COMMAND LINE INTERFACE*
+================================================================
+
+shortcuts:
+ctrl + d = logout
+ctrl + 1 = clear
+tab = auto-filling
+up arrow = to use previous commands
+* = all 
+
+in linux root is the admin.
+LINUX COMMANDS:
+
+1. sudo -i: to switch to root user
+2. sudo su -: to switch to root user
+3. touch file1: to create a file
+4. ls/ll: to list the file
+5. cat file1: to show the content in file1
+6. cat>file1: to insert the content
+7. rm file1: to remove a file
+8. rm file1 -f: to remove a file forcefully
+9. rm * -f: to remove all files
+10. rm j* -f: all files starting with j
+11. cp file1 file2: to copy content from file1 to file2
+12. mv file1 file4: to rename file1 with file4
+
+
